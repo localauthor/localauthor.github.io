@@ -8,11 +8,11 @@
     <language>en-us</language>
     <lastBuildDate>Wed, 23 Dec 2026 17:41:00 +0200</lastBuildDate><atom:link href="https://localauthor.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Other</title>
-      <link>https://localauthor.github.io/categories/other/</link>
+      <title>Emacs</title>
+      <link>https://localauthor.github.io/categories/emacs/</link>
       <pubDate>Wed, 23 Dec 2026 17:41:00 +0200</pubDate>
       
-      <guid>https://localauthor.github.io/categories/other/</guid>
+      <guid>https://localauthor.github.io/categories/emacs/</guid>
       <description></description>
     </item>
     
@@ -26,20 +26,20 @@
     </item>
     
     <item>
+      <title>Other</title>
+      <link>https://localauthor.github.io/categories/other/</link>
+      <pubDate>Wed, 23 Sep 2026 13:27:00 +0300</pubDate>
+      
+      <guid>https://localauthor.github.io/categories/other/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Place</title>
       <link>https://localauthor.github.io/categories/place/</link>
       <pubDate>Fri, 03 Oct 2025 10:04:00 +0300</pubDate>
       
       <guid>https://localauthor.github.io/categories/place/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Emacs</title>
-      <link>https://localauthor.github.io/categories/emacs/</link>
-      <pubDate>Thu, 18 Sep 2025 12:17:00 +0300</pubDate>
-      
-      <guid>https://localauthor.github.io/categories/emacs/</guid>
       <description></description>
     </item>
     
