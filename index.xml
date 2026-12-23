@@ -61,7 +61,7 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;M-x consult-trouve&lt;/code&gt;: results appear as you type, grouped by file, with page numbers for PDFs.&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;C-l&lt;/code&gt; on a result: every match in that file, with a preview of the page as you move through them.&lt;/li&gt;
-&lt;li&gt;Pick a match: a PDF opens in PDF Expert at that page (Emacs will need Accessibility permission); an Org or text file opens in Emacs at that line.&lt;/li&gt;
+&lt;li&gt;Pick a match: a PDF opens in Preview or PDF Expert at that page (Emacs will need Accessibility permission); an Org or text file opens in Emacs at that line.&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;M-x consult-trouve-shelf&lt;/code&gt;: your reading shelves, without leaving Emacs.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;figure&gt;&lt;img src=&#34;https://localauthor.github.io/images/trouve-emacs.png&#34;
