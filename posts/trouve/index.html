@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html data-color-scheme="light">
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trouvé — An App for People With Too Many PDFs · . local author .</title>
+
+
+
+<link rel="stylesheet" href="https://localauthor.github.io/css/rocinante.css" />
+
+<link rel="shortcut icon" href=".favicon.png">
+
+<body>
+    <header><h2>
+  
+  <a href="/">‹ . local author .</a>
+  
+</h2>
+<p class="horizontal-links"><a href="/feed"
+     
+     
+     >RSS</a><a href="/categories"
+     
+     
+     >Categories</a><a href="/about"
+     
+     
+     >About</a></p>
+
+<about>
+  : notes on place, literature, history, and method :
+</about>
+
+
+
+<hr>
+<br>
+</header>
+    <main>
+
+    <div class="post">
+        <div class="title-group">
+            <div class="title">
+                <h1>Trouvé — An App for People With Too Many PDFs</h1>
+            </div>
+            <article class="content">
+            <style>.org-center { margin-left: auto; margin-right: auto; text-align: center; }</style>
+<div class="org-center">
+<p><strong>——————————————————————————————</strong></p>
+</div>
+<style>.org-center { margin-left: auto; margin-right: auto; text-align: center; }</style>
+<div class="org-center">
+<figure><img src="/images/trouve-icon.svg"
+			alt="Trouvé&#39;s icon" width="160">
+</figure>
+
+</div>
+<style>.org-center { margin-left: auto; margin-right: auto; text-align: center; }</style>
+<div class="org-center">
+<p><strong>———————————————————-</strong></p>
+</div>
+<p>Introducing <a href="https://github.com/localauthor/trouve" target="_blank">Trouvé</a>, a Mac app for browsing, searching through, and reading your documents: PDFs, EPUBs, Word files, notes.</p>
+<p>It includes a simple PDF reader with light annotation capabilities — just highlights and notes.</p>
+<p>It also has reading shelves, to help you keep track of what you&rsquo;re reading now, what you intend to read soon, and what you promise you&rsquo;ll get around to eventually.</p>
+<figure><img src="/images/trouve-search.png"
+			alt="Figure 1: Searching a sample library." width="100%"><figcaption>
+			<p><span class="figure-number">Figure 1: </span>Searching a sample library.</p>
+		</figcaption>
+</figure>
+
+<p><em>Trouvé</em> is French for “found” — but this program is not a substitute for macOS&rsquo;s Finder, since it only indexes the folders you point it to. Your files stay where they are. Trouvé doesn&rsquo;t import them into a library or reorganize them behind your back. It only indexes them, and will move them around only if you tell it to.</p>
+<p>Think of Trouvé as a frontend to a file database, where the files are all the documents you use for a particular purpose. In my case, I point it toward everything I use for research and teaching — PDFs, lecture notes, course descriptions.</p>
+<p>You can also have more than one database, each with its own folders: say, one for research and teaching, and another for your personal documents, like scanned receipts or refrigerator manuals.</p>
+<p>This came about because macOS Finder left something (a lot) to be desired, and otherwise excellent alternatives like DEVONthink and EagleFiler didn&rsquo;t fit how I work, in either their database structure or their interface.</p>
+<p>Maybe Trouvé will fit how you work. <a href="mailto:trouve@grantrosson.com">Let me know</a>!</p>
+<p>NOTE: Trouvé was made with Claude. It is free and open source (GPL v3), and the code is <a href="https://github.com/localauthor/trouve" target="_blank">on GitHub</a>.</p>
+<h2 id="what-it-does">What it does</h2>
+<ul>
+<li><strong>Searches the full text as you type.</strong> Results show the matching lines, and a PDF opens right there at the first match.</li>
+<li><strong>Searches precisely.</strong> Phrases, OR, NOT and proximity: <code>whale NEAR ship</code> finds places where the two words are close together.</li>
+<li><strong>Keeps track of your reading.</strong> Shelves like Reading Now, Up Next and Pile, and it remembers your page.</li>
+<li><strong>Highlights and notes.</strong> They&rsquo;re standard PDF highlights, so other apps can see them. You can copy them all out as Markdown or Org, with page numbers.</li>
+</ul>
+<figure><img src="/images/trouve-shelf.png"
+			alt="Figure 2: The Reading Now shelf, with sample files." width="100%"><figcaption>
+			<p><span class="figure-number">Figure 2: </span>The Reading Now shelf, with sample files.</p>
+		</figcaption>
+</figure>
+
+<h2 id="emacs">Emacs</h2>
+<p>If you use Emacs, there&rsquo;s a small package available, <a href="https://github.com/localauthor/trouve/blob/main/emacs/consult-trouve.el" target="_blank"><code>consult-trouve</code></a>, that will search your Trouvé index from the minibuffer.</p>
+<ul>
+<li><code>M-x consult-trouve</code>: results appear as you type, grouped by file, with page numbers for PDFs.</li>
+<li><code>C-l</code> on a result: every match in that file, with a preview of the page as you move through them.</li>
+<li>Pick a match: a PDF opens in PDF Expert at that page (Emacs will need Accessibility permission); an Org or text file opens in Emacs at that line.</li>
+<li><code>M-x consult-trouve-shelf</code>: your reading shelves, without leaving Emacs.</li>
+</ul>
+<figure><img src="/images/trouve-emacs.png"
+			alt="Figure 3: C-l in Emacs, with a sample file." width="100%"><figcaption>
+			<p><span class="figure-number">Figure 3: </span><code>C-l</code> in Emacs, with a sample file.</p>
+		</figcaption>
+</figure>
+
+<p>The search program comes inside the app, so there&rsquo;s nothing to build. Put Trouvé in your Applications folder, install the <a href="https://github.com/minad/consult" target="_blank"><code>consult</code></a> package, save <code>consult-trouve.el</code> in a folder of its own, and add:</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-emacs-lisp" data-lang="emacs-lisp"><span style="display:flex;"><span>(<span style="color:#a90d91">use-package</span> <span style="color:#000">consult-trouve</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#a90d91">:load-path</span> <span style="color:#c41a16">&#34;~/.emacs.d/consult-trouve&#34;</span>  <span style="color:#177500">;; wherever you saved it</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#a90d91">:commands</span> (<span style="color:#000">consult-trouve</span> <span style="color:#000">consult-trouve-shelf</span>))
+</span></span></code></pre></div><h2 id="nota-bene">Nota Bene</h2>
+<p>I built this for my own specific needs, and it&rsquo;s shaped around the way I work. It&rsquo;s an early version with no warranty. It can rename, move, tag and trash files, and write highlights into PDFs, when you ask it to. Keep backups.</p>
+<p>I can&rsquo;t promise support or fixes, but you&rsquo;re welcome to fork it and make it your own.</p>
+<h2 id="get-it">Get it</h2>
+<p>Download it from the <a href="https://github.com/localauthor/trouve/releases" target="_blank">Releases page</a>, unzip, and drag Trouvé to your Applications folder. You&rsquo;ll need macOS 14 or later.</p>
+
+        </article>
+            
+    </article>
+
+
+    </main>
+    <footer><hr>
+
+</footer>
+  </body>
+</html>
